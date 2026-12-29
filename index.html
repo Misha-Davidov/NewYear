@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b2c">
+  <title>С Новым годом, Алиненок! ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+
+  <header class="hero" id="top">
+    <div class="hero-content">
+      <div class="eyebrow">самому дорогому человеку</div>
+      <h1>С Новым годом,<span>Алина!</span></h1>
+      <p>Пусть эта волшебная ночь станет началом года, в котором будет ещё больше счастья, нежности, улыбок и наших общих моментов.</p>
+      <div class="together-note">Мы вместе с 8 апреля 2023 года · <span id="togetherTime">считаем наши счастливые дни</span></div>
+      <a class="button" href="#letter">Открыть моё поздравление <span>♥</span></a>
+      <div class="scroll-note">впереди немного волшебства<span>↓</span></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="letter-section" id="letter">
+      <div class="section-inner">
+        <div class="section-kicker">несколько важных слов</div>
+        <h2>Для тебя, моя Алина</h2>
+        <p class="lead">Самое главное, что я хочу сказать тебе в этот праздник.</p>
+        <article class="letter">
+          <p>Моя любимая зая, мой Алинёнок!</p>
+          <p>С Новым годом, родная! ❤️ Я хочу, чтобы в новом году ты как можно чаще улыбалась, чувствовала себя самой любимой и никогда не сомневалась в том, насколько ты особенная для меня.</p>
+          <p>Пусть исполняются даже самые смелые твои желания, рядом будут поводы для радости, а любые трудности оказываются лишь короткими остановками на пути к чему-то прекрасному.</p>
+          <p>Я очень дорожу каждым моментом рядом с тобой. И больше всего хочу, чтобы впереди у нас было ещё много совместных приключений, уютных вечеров, путешествий, объятий и воспоминаний, которые захочется пересматривать снова и снова.</p>
+          <p>Спасибо, что ты есть в моей жизни. Пусть этот год будет счастливым для нас обоих. Я тебя очень люблю!</p>
+          <p class="signature">Твой любимый ❤️</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="photos">
+      <div class="section-inner">
+        <div class="section-kicker">наши мгновения</div>
+        <h2>История в фотографиях</h2>
+        <p class="lead">Десять кадров нашей маленькой истории. Листай фотографии — и пусть каждый снимок напоминает о чём-то тёплом ❤️</p>
+
+        <!-- ФОТОГРАФИИ: положи свои 10 изображений в папку images
+             и укажи их имена в src ниже. Например: images/photo-1.jpg -->
+        <div class="photo-slider" aria-label="Слайдер наших фотографий">
+          <div class="photo-track" id="photoTrack">
+            <figure class="photo-slide"><img src="images/photo-1.jpg" alt="Наше фото 1"><figcaption>Мгновения, которые хочется помнить</figcaption></figure>
+            <figure class="photo-slide"><img src="images/photo-2.jpg" alt="Наше фото 2"><figcaption>Только мы ❤️</figcaption></figure>
+            <figure class="photo-slide"><img src="images/photo-3.jpg" alt="Наше фото 3"><figcaption>Счастье в простых моментах</figcaption></figure>
+            <figure class="photo-slide"><img src="images/photo-4.jpg" alt="Наше фото 4"><figcaption>Моё любимое место — рядом с тобой</figcaption></figure>
+            <figure class="photo-slide"><img src="images/photo-5.jpg" alt="Наше фото 5"><figcaption>Ещё одно наше воспоминание</figcaption></figure>
+            <figure class="photo-slide"><img src="images/photo-6.jpg" alt="Наше фото 6"><figcaption>Улыбайся, мой Алинёнок</figcaption></figure>
+            <figure class="photo-slide"><img src="images/photo-7.jpg" alt="Наше фото 7"><figcaption>Наш маленький мир</figcaption></figure>
+            <figure class="photo-slide"><img src="images/photo-8.jpg" alt="Наше фото 10"><figcaption>И это только начало ❤️</figcaption></figure>
+          </div>
+          <button class="slider-arrow slider-prev" id="photoPrev" type="button" aria-label="Предыдущая фотография"><</button>
+          <button class="slider-arrow slider-next" id="photoNext" type="button" aria-label="Следующая фотография">></button>
+        </div>
+        <div class="slider-bottom">
+          <div class="slider-dots" id="photoDots" aria-label="Выбрать фотографию"></div>
+          <div class="slider-counter"><span id="photoCurrent">01</span> / 8</div>
+        </div>
+    </section>
+
+
+    <section class="surprise-section" id="surprise">
+      <div class="section-inner surprise-inner">
+        <div class="section-kicker">только для тебя</div>
+        <h2>У меня есть для тебя кое-что ещё</h2>
+        <p class="lead" style="margin-inline:auto">Нажми на конверт, зая. Внутри — ещё несколько слов, которые я хочу тебе сказать.</p>
+        <button class="envelope" id="envelopeButton" type="button" aria-expanded="false" aria-controls="hiddenLetter">
+          <span class="envelope-heart">♥</span><span class="envelope-label">Открыть письмо</span>
+        </button>
+        <div class="hidden-letter" id="hiddenLetter" hidden>
+          <p>Мой Алинёнок, если бы мне снова пришлось выбирать, с кем разделить все счастливые моменты, смешные истории, тихие вечера и даже самые обычные дни, я бы снова выбрал тебя.</p>
+          <p>Пусть впереди у нас будет ещё тысяча поводов смеяться, обниматься и говорить друг другу самые важные слова. Я хочу продолжать нашу историю — день за днём, вместе. Люблю тебя, зая! ❤️</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="reasons-section" id="reasons">
+      <div class="section-inner reasons-inner">
+        <div class="section-kicker">это ещё не всё</div>
+        <h2>100 причин, почему я тебя люблю</h2>
+        <p class="lead" style="margin-inline:auto">Вот одна из них. Нажимай, чтобы открыть следующую — и помни, что причин намного больше ста.</p>
+        <div class="reason-card">
+          <div class="reason-number" id="reasonNumber">Причина № 1</div>
+          <p id="reasonText">Потому что рядом с тобой даже самый обычный день становится особенным.</p>
+          <button class="button" id="reasonButton" type="button">Следующая причина ♥</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-section" id="final">
+      <div class="final-content">
+        <div class="final-star">✦</div>
+        <div class="section-kicker">и самое главное</div>
+        <h2>Алина, я выбираю тебя.<br><span>Снова и снова.</span></h2>
+        <p>Пусть впереди будет ещё много Новых годов, которые мы встретим вместе. Я люблю тебя, моя зая! ❤️</p>
+        <a class="button" href="#top">Вернуться к началу ↑</a>
+      </div>
+    </section>
+
+    <section class="memories">
+      <div class="section-inner">
+        <div class="section-kicker">маленькие причины для счастья</div>
+        <h2>Что я хочу взять с собой в новый год</h2>
+        <p class="lead">Не вещи и не обещания — а то, что делает наши дни особенными.</p>
+        <div class="memory-grid">
+          <article class="memory-card"><div class="icon">✨</div><h3>Наши приключения</h3><p>Новые места, спонтанные идеи и истории, которые будут только нашими.</p></article>
+          <article class="memory-card"><div class="icon">☕</div><h3>Уютные вечера</h3><p>Разговоры обо всём, любимые фильмы и чувство, что мы именно там, где должны быть.</p></article>
+          <article class="memory-card"><div class="icon">❤️</div><h3>Быть рядом</h3><p>Поддерживать друг друга, чаще обниматься и вместе радоваться мелочам.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wish-section">
+      <div class="section-inner">
+        <div class="section-kicker">маленькое новогоднее чудо</div>
+        <h2>Пожелание для тебя</h2>
+        <p class="lead" style="margin-inline:auto">Нажми на кнопку — и получи ещё одно тёплое пожелание на наступающий год.</p>
+        <div class="wish-box">
+          <div style="font-size:2rem">🎁</div>
+          <p id="wishText">У тебя впереди целый год возможностей. Пусть каждая из них ведёт тебя к счастью!</p>
+          <button class="button" id="wishButton" type="button">Получить пожелание ✨</button>
+        </div>
+        <div class="countdown" aria-label="Обратный отсчёт до Нового года">
+          <div class="time-unit"><strong id="days">00</strong><span>дней</span></div>
+          <div class="time-unit"><strong id="hours">00</strong><span>часов</span></div>
+          <div class="time-unit"><strong id="minutes">00</strong><span>минут</span></div>
+          <div class="time-unit"><strong id="seconds">00</strong><span>секунд</span></div>
+        </div>
+        <p style="color:#aebdca;font-size:.8rem;margin-top:14px">До Нового года — и до новых счастливых моментов вместе.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>Сделано с <b>♥</b> специально для Алины · Новый год, 2027</footer>
+
+  <script>
+    // Небольшой снегопад на фоне
+    const snow = document.getElementById('snow');
+    for (let i = 0; i < 42; i++) {
+      const flake = document.createElement('span');
+      flake.className = 'flake';
+      flake.textContent = Math.random() > .5 ? '❄' : '·';
+      flake.style.left = Math.random() * 100 + '%';
+      flake.style.fontSize = (8 + Math.random() * 13) + 'px';
+      flake.style.animationDuration = (8 + Math.random() * 13) + 's';
+      flake.style.animationDelay = (-Math.random() * 20) + 's';
+      snow.appendChild(flake);
+    }
+
+
+    // Слайдер фотографий: 10 кадров, переключение стрелками и точками.
+    const photoTrack = document.getElementById('photoTrack');
+    const photoSlides = Array.from(photoTrack.querySelectorAll('.photo-slide'));
+    const photoDots = document.getElementById('photoDots');
+    const photoCurrent = document.getElementById('photoCurrent');
+    let currentPhoto = 0;
+
+    photoSlides.forEach((slide, index) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'slider-dot';
+      dot.setAttribute('aria-label', 'Показать фотографию ' + (index + 1));
+      dot.addEventListener('click', () => showPhoto(index));
+      photoDots.appendChild(dot);
+    });
+
+    function showPhoto(index) {
+      currentPhoto = (index + photoSlides.length) % photoSlides.length;
+      photoTrack.style.transform = `translateX(-${currentPhoto * 100}%)`;
+      photoCurrent.textContent = String(currentPhoto + 1).padStart(2, '0');
+      Array.from(photoDots.children).forEach((dot, i) => {
+        dot.classList.toggle('active', i === currentPhoto);
+        dot.setAttribute('aria-current', i === currentPhoto ? 'true' : 'false');
+      });
+    }
+    document.getElementById('photoPrev').addEventListener('click', () => showPhoto(currentPhoto - 1));
+    document.getElementById('photoNext').addEventListener('click', () => showPhoto(currentPhoto + 1));
+    showPhoto(0);
+
+    // Пожелания-сюрпризы
+    const wishes = [
+      'Пусть каждый день приносит тебе хотя бы одну причину искренне улыбнуться. ❤️',
+      'Желаю, чтобы мечты становились планами, а планы — красивой реальностью.',
+      'Пусть рядом всегда будут любовь, забота, спокойствие и люди, которые ценят тебя.',
+      'Желаю тебе смелости для больших мечтаний и сил для их воплощения.',
+      'Пусть в новом году у нас будет ещё больше поводов сказать: «Как же хорошо, что мы вместе!»',
+      'Пусть счастье прячется в мелочах, а приятных сюрпризов будет намного больше, чем ожидалось. ✨'
+    ];
+    document.getElementById('wishButton').addEventListener('click', () => {
+      const text = document.getElementById('wishText');
+      let next = wishes[Math.floor(Math.random() * wishes.length)];
+      if (wishes.length > 1 && next === text.textContent) next = wishes[(wishes.indexOf(next) + 1) % wishes.length];
+      text.textContent = next;
+    });
+
+
+    // Открытие личного письма из конверта
+    document.getElementById('envelopeButton').addEventListener('click', () => {
+      const letter = document.getElementById('hiddenLetter');
+      const button = document.getElementById('envelopeButton');
+      const opening = letter.hidden;
+      letter.hidden = !opening;
+      button.setAttribute('aria-expanded', String(opening));
+      button.querySelector('.envelope-label').textContent = opening ? 'Письмо открыто ❤️' : 'Открыть письмо';
+    });
+
+    // 100 коротких причин — по одной за нажатие
+    const reasons = [
+      'Потому что рядом с тобой даже самый обычный день становится особенным.',
+      'За твою улыбку, от которой у меня теплеет на душе.',
+      'За то, как уютно мне рядом с тобой.',
+      'За твой смех, который хочется слышать снова и снова.',
+      'Потому что ты — мой любимый человек.',
+      'За твои объятия, в которых весь мир становится спокойнее.',
+      'За твою нежность и заботу.',
+      'Потому что с тобой хочется строить планы.',
+      'За наши маленькие шутки, понятные только нам.',
+      'Потому что я могу быть собой рядом с тобой.',
+      'За каждый наш разговор — даже ни о чём.',
+      'За то, что ты умеешь сделать меня счастливее одним сообщением.',
+      'Потому что мне нравится узнавать тебя всё больше.',
+      'За твои милые привычки и особенности.',
+      'Потому что я скучаю по тебе, даже когда мы недавно виделись.',
+      'За каждый момент, который мы проживаем вместе.',
+      'Потому что ты делаешь мою жизнь ярче.',
+      'За твою искренность.',
+      'Потому что твой голос для меня особенный.',
+      'За то, что с тобой хочется встречать каждый новый день.'
+    ];
+    let reasonIndex = 0;
+    document.getElementById('reasonButton').addEventListener('click', () => {
+      reasonIndex = (reasonIndex + 1) % reasons.length;
+      document.getElementById('reasonNumber').textContent = 'Причина № ' + (reasonIndex + 1);
+      document.getElementById('reasonText').textContent = reasons[reasonIndex];
+    });
+
+    // Сколько времени мы вместе с 8 апреля 2023 года
+    function updateTogetherTime() {
+      const start = new Date(2023, 3, 8);
+      const now = new Date();
+      const days = Math.max(0, Math.floor((now - start) / 86400000));
+      document.getElementById('togetherTime').textContent = days + ' дней вместе';
+    }
+    updateTogetherTime();
+
+    // Отсчёт до ближайшего 1 января
+    function updateCountdown() {
+      const now = new Date();
+      let target = new Date(now.getFullYear() + 1, 0, 1, 0, 0, 0);
+      if (now.getMonth() === 0 && now.getDate() === 1) target = new Date(now.getFullYear(), 0, 1, 0, 0, 0);
+      const diff = Math.max(0, target - now);
+      const units = {
+        days: Math.floor(diff / 86400000),
+        hours: Math.floor(diff / 3600000) % 24,
+        minutes: Math.floor(diff / 60000) % 60,
+        seconds: Math.floor(diff / 1000) % 60
+      };
+      Object.entries(units).forEach(([id, value]) => document.getElementById(id).textContent = String(value).padStart(2, '0'));
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
